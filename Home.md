@@ -17,4 +17,6 @@ L'application comprend:
 
 - Une page "Inscription" permettant à l'utilisateur de s'inscrire
 
+- Un popup "A propos" qui lorsqu'il est cliqué, affiche une page information sur l'application
+
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
